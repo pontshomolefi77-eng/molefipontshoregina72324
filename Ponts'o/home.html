@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Molefi Online Magazine | Home</title>
+    <meta name="description" content="Molefi Online Magazine curated by Ponts'o Molefi. Lifestyle, culture, technology, and entertainment with a visionary edge.">
+    <meta name="keywords" content="digital magazine, lifestyle, culture, technology, entertainment, Afrofuturism, Ponts'o Molefi">
+    <meta name="author" content="Ponts'o Molefi">
+    <meta property="og:title" content="Molefi Online Magazine | Home">
+    <meta property="og:description" content="Lifestyle, culture, technology, and entertainment with a visionary edge.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com/">
+    <meta property="og:image" content="https://yourdomain.com/images/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#c084fc">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="cursor-glow"></div>
+    <div class="cursor-dot"></div>
+
+    <header class="masthead">
+        <div class="logo-container">
+            <h1 class="mag-logo">MOLEFI<span>//</span>MAGAZINE</h1>
+            <p class="tagline">curated by Ponts'o Molefi — future culture decoded</p>
+        </div>
+        <nav class="hyper-nav">
+            <ul>
+                <li><a href="home.html" class="active-nav" aria-current="page">HOME</a></li>
+                <li><a href="feature.html">FEATURE</a></li>
+                <li><a href="entertainment.html">ENTERTAINMENT</a></li>
+                <li><a href="multimedia.html">MULTIMEDIA</a></li>
+                <li><a href="editorial.html">EDITORIAL</a></li>
+            </ul>
+            <button class="menu-icon" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        </nav>
+        <button class="theme-toggle" aria-label="Toggle dark/light mode">
+            <i class="fas fa-moon"></i>
+        </button>
+    </header>
+
+    <main id="main-content">
+        <section class="hero-vision">
+            <div class="hero-text" data-speed="0.8">
+                <div class="hero-badge">✦ EDITION 01 / VOICES OF TOMORROW</div>
+                <h2>Where identity<br>meets <span class="glitch-text" data-text="hyper-culture">hyper-culture</span></h2>
+                <p>Lifestyle, technology, and radical storytelling — a digital sanctuary for the visionary.</p>
+                <a href="feature.html" class="hero-cta magnetic">DIVE INTO FEATURE <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="hero-image-grid" data-speed="1.2">
+                <div class="hero-img hero-img1" data-bg="https://picsum.photos/id/169/300/200"></div>
+                <div class="hero-img hero-img2" data-bg="https://picsum.photos/id/20/300/200"></div>
+                <div class="hero-img hero-img3" data-bg="https://picsum.photos/id/104/300/200"></div>
+            </div>
+        </section>
+
+        <!-- Filter bar -->
+        <div class="filter-bar">
+            <input type="text" id="searchInput" placeholder="Search articles...">
+            <div class="filter-buttons">
+                <button data-cat="all" class="filter-btn active">All</button>
+                <button data-cat="lifestyle" class="filter-btn">Lifestyle</button>
+                <button data-cat="culture" class="filter-btn">Culture</button>
+                <button data-cat="technology" class="filter-btn">Technology</button>
+                <button data-cat="entertainment" class="filter-btn">Entertainment</button>
+            </div>
+        </div>
+
+        <!-- Lifestyle Section -->
+        <section class="category-section">
+            <div class="section-header">
+                <h3 class="section-title"><i class="fas fa-leaf"></i> LIFESTYLE</h3>
+                <a href="#" class="view-all">view all →</a>
+            </div>
+            <div class="article-grid">
+                <article class="card tilt-card" data-category="lifestyle">
+                    <div class="card-img" data-bg="https://picsum.photos/id/20/400/300"></div>
+                    <div class="card-content">
+                        <span class="card-category">SLOW LIVING</span>
+                        <h4>The art of digital minimalism in an AI era</h4>
+                        <p>How Gen Z curates offline sanctuaries while staying hyperconnected.</p>
+                        <a href="#" class="read-more">read more →</a>
+                    </div>
+                </article>
+                <article class="card tilt-card" data-category="lifestyle">
+                    <div class="card-img" data-bg="https://picsum.photos/id/26/400/300"></div>
+                    <div class="card-content">
+                        <span class="card-category">WELLNESS</span>
+                        <h4>Urban retreats: sauna rituals & sonic therapy</h4>
+                        <p>Exploring healing practices that redefine self-care.</p>
+                        <a href="#" class="read-more">read more →</a>
+                    </div>
+                </article>
+                <article class="card tilt-card" data-category="lifestyle">
+                    <div class="card-img" data-bg="https://picsum.photos/id/30/400/300"></div>
+                    <div class="card-content">
+                        <span class="card-category">FASHION</span>
+                        <h4>Afro-surrealism on the runway</h4>
+                        <p>Designers reimagining ancestral futurism.</p>
+                        <a href="#" class="read-more">read more →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Culture & Technology double exposure -->
+        <section class="double-grid">
+            <div class="culture-block" data-speed="0.9">
+                <div class="section-header">
+                    <h3 class="section-title"><i class="fas fa-globe"></i> CULTURE</h3>
+                    <a href="#" class="view-all">explore →</a>
+                </div>
+                <div class="culture-card-feat">
+                    <div class="card-img-large" data-bg="https://picsum.photos/id/104/800/500"></div>
+                    <div class="overlay-text">
+                        <h4>Gqom 2.0: the sound of diaspora resistance</h4>
+                        <p>How underground Durban beats conquered global clubs.</p>
+                    </div>
+                </div>
+                <div class="mini-article-list">
+                    <div class="mini-item"><i class="fas fa-microphone-alt"></i> <span>Oral futures: storytelling in the metaverse</span></div>
+                    <div class="mini-item"><i class="fas fa-palette"></i> <span>Artists reclaiming ancestral algorithms</span></div>
+                </div>
+            </div>
+            <div class="tech-block" data-speed="1.1">
+                <div class="section-header">
+                    <h3 class="section-title"><i class="fas fa-microchip"></i> TECHNOLOGY</h3>
+                    <a href="#" class="view-all">future tech →</a>
+                </div>
+                <div class="article-grid tech-mini">
+                    <article class="card compact tilt-card" data-category="technology">
+                        <div class="card-img" data-bg="https://picsum.photos/id/0/300/200"></div>
+                        <div class="card-content"><h4>Generative AI & creative ownership</h4><p>Who owns the prompt?</p></div>
+                    </article>
+                    <article class="card compact tilt-card" data-category="technology">
+                        <div class="card-img" data-bg="https://picsum.photos/id/15/300/200"></div>
+                        <div class="card-content"><h4>Web3 social clubs are the new nightlife</h4><p>Decentralized communities IRL</p></div>
+                    </article>
+                    <article class="card compact tilt-card" data-category="technology">
+                        <div class="card-img" data-bg="https://picsum.photos/id/42/300/200"></div>
+                        <div class="card-content"><h4>Biophilic architecture meets smart cities</h4><p>Green tech revolution</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Entertainment spotlight with hover video preview -->
+        <section class="entertainment-spotlight">
+            <div class="section-header">
+                <h3 class="section-title"><i class="fas fa-film"></i> ENTERTAINMENT</h3>
+                <a href="entertainment.html" class="view-all">full coverage →</a>
+            </div>
+            <div class="ent-grid">
+                <div class="ent-card tilt-card" data-category="entertainment">
+                    <div class="card-img" data-bg="https://picsum.photos/id/106/400/250"></div>
+                    <div class="card-content"><h4>'The Color Purple' remake shakes box office</h4><p>Musical reimagination that speaks to new generation.</p></div>
+                </div>
+                <div class="ent-card tilt-card" data-category="entertainment">
+                    <div class="card-img" data-bg="https://picsum.photos/id/96/400/250"></div>
+                    <div class="card-content"><h4>Tyla, Amapiano & the global pop takeover</h4><p>Why African rhythms dominate charts.</p></div>
+                </div>
+                <div class="video-teaser">
+                    <div class="video-label"><i class="fas fa-video"></i> EXCLUSIVE INTERVIEW</div>
+                    <div class="video-hover-container">
+                        <video class="hover-video" poster="https://picsum.photos/id/119/400/250" muted loop>
+                            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-caption">Ponts'o Molefi in conversation with Rungano Nyoni</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="hyperfooter">
+        <div class="footer-inner">
+            <div class="footer-brand"><h3>MOLEFI<span>//</span>MAG</h3><p>Ponts'o Molefi — editorial direction & creative vision</p></div>
+            <div class="footer-links"><a href="#">instagram</a><a href="#">twitter</a><a href="#">newsletter</a><a href="#">contact</a></div>
+            <div class="footer-copy">© 2025 Molefi Online Magazine — all myths reserved</div>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn" class="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

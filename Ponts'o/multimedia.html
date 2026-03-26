@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Molefi | Multimedia & Video Interviews</title>
+    <meta name="description" content="Exclusive video interviews and visual essays from Molefi Online Magazine. Conversations with icons and creators.">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#c084fc">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="cursor-glow"></div>
+    <div class="cursor-dot"></div>
+
+    <header class="masthead"><div class="logo-container"><h1 class="mag-logo">MOLEFI<span>//</span>MAGAZINE</h1><p class="tagline">curated by Ponts'o Molefi</p></div><nav class="hyper-nav"><ul><li><a href="home.html">HOME</a></li><li><a href="feature.html">FEATURE</a></li><li><a href="entertainment.html">ENTERTAINMENT</a></li><li><a href="multimedia.html" class="active-nav" aria-current="page">MULTIMEDIA</a></li><li><a href="editorial.html">EDITORIAL</a></li></ul><button class="menu-icon" aria-label="Menu"><i class="fas fa-bars"></i></button></nav>
+        <button class="theme-toggle" aria-label="Toggle dark/light mode"><i class="fas fa-moon"></i></button>
+    </header>
+    <main id="main-content" class="multimedia-main">
+        <div class="page-header"><h2>VIDEO INTERVIEWS / VISUAL ESSAYS</h2><p>Exclusive conversations with icons & image-driven stories from Molefi archive</p></div>
+        <section class="video-gallery">
+            <div class="video-card">
+                <div class="video-thumb" data-bg="https://picsum.photos/id/29/500/300"><i class="fas fa-play-circle"></i></div>
+                <h3>Ponts'o Molefi in conversation with Burna Boy</h3>
+                <p>On afrofusion, activism, and legacy — 25min interview</p>
+                <button class="play-btn" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4">▶ Preview</button>
+                <video class="hidden-vid" controls></video>
+            </div>
+            <div class="video-card">
+                <div class="video-thumb" data-bg="https://picsum.photos/id/155/500/300"><i class="fas fa-play-circle"></i></div>
+                <h3>Tech + Tradition: The Digital Shaman</h3>
+                <p>VR artist collective interview</p>
+                <button class="play-btn" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4">▶ Watch</button>
+                <video class="hidden-vid" controls></video>
+            </div>
+            <div class="video-card">
+                <div class="video-thumb" data-bg="https://picsum.photos/id/96/500/300"><i class="fas fa-play-circle"></i></div>
+                <h3>Fashion Forward with Thebe Magugu</h3>
+                <p>Ponts'o Molefi explores identity through garments</p>
+                <button class="play-btn" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4">▶ Play</button>
+                <video class="hidden-vid" controls></video>
+            </div>
+        </section>
+        <div class="image-heavy-gallery">
+            <h3><i class="fas fa-camera-retro"></i> MOLEFI VISUAL DIARIES</h3>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-bg="https://picsum.photos/id/10/300/300" data-lightbox></div>
+                <div class="gallery-item" data-bg="https://picsum.photos/id/40/300/300" data-lightbox></div>
+                <div class="gallery-item" data-bg="https://picsum.photos/id/60/300/300" data-lightbox></div>
+                <div class="gallery-item" data-bg="https://picsum.photos/id/76/300/300" data-lightbox></div>
+            </div>
+        </div>
+    </main>
+    <footer class="hyperfooter"><div class="footer-inner"><div class="footer-brand"><h3>MOLEFI<span>//</span>MAG</h3><p>multiverse of stories</p></div><div class="footer-links"><a href="#">instagram</a><a href="#">vimeo</a></div><div class="footer-copy">© 2025 Molefi — video interviews archive</div></div></footer>
+
+    <button id="scrollTopBtn" class="scroll-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
